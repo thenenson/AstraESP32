@@ -1,3 +1,9 @@
 # Astra
 ****
-бла бла бла че нибудь потом добавлю ибо проект до сих пор в разработке
+Astra is a first (I guess) modular ESP32 firmware, with some unique features
+
+## Features
+- Split-panel interface
+- Setup wizard (joystick or buttons)
+- Modular system
+- Games (Snake, Pong)
